@@ -1,0 +1,592 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #010f21;
+            color: white;
+            min-height: 100vh;
+            padding: 40px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #20d9d0;
+        }
+
+        .home {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 500px;
+            gap: 40px;
+        }
+
+        .content {
+            max-width: 550px;
+        }
+
+        .content h3 {
+            font-size: 22px;
+        }
+
+        .content h1 {
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .content h2 {
+            color: #20d9d0;
+            margin-bottom: 20px;
+        }
+
+        .content p {
+            line-height: 1.7;
+        }
+
+        .photo {
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            border: 5px solid #20d9d0;
+            padding: 7px;
+            box-shadow: 0 0 25px #20d9d0;
+            cursor: pointer;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 30px;
+            background: #20d9d0;
+            cursor: pointer;
+            font-size: 16px;
+        }
+     @media(max-width: 750px) {
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+                justify-content: center;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .content h1 {
+                font-size: 35px;
+            }
+           
+        }
+            .photo {
+                width: 400px;
+                height: 400px;
+                border-radius: 50%;
+                border: 5px solid #20d9d0;
+                box-shadow: 0 0 30px #20d9d0;
+            }
+            .photo img{
+                width: 100%;
+                height: 100%;
+                border-radius: 50%;
+        
+            }
+           
+.photo {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    border: 5px solid #20d9d0;
+    padding: 7px;
+    box-shadow: 0 0 25px #20d9d0;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+    .about {
+    text-align: center;
+    padding: 60px 20px;
+    height: 600px;
+    margin-top: 180px;
+}
+     .about h2{
+        color: #20d9d0;
+        font-size: 35px;
+        margin-bottom: 20px;
+        padding-top: 80px;       
+     }
+     .about h2 {
+    font-size: 50px;
+    color: white;
+}
+
+.about h2 span {
+    color: #20d9d0;
+}
+     .about p{
+        font-size: 18px;
+        margin: 20px;
+     }
+      .myservice {
+    font-size: 20px;
+    text-align: center;
+    color: #20d9d0;
+    padding-top: 120px;
+    padding-bottom: 30px;
+}
+.myservice h2 {
+    font-size: 50px;
+    color: white;
+}
+
+.myservice h2 span {
+    color: #20d9d0;
+}
+       .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.height, .width, .msoffice {
+    transition: 1s;
+    height: 250px;
+    width: 320px;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #022d66;
+    background-color: #011530;
+    border-radius: 10px;
+}
+
+.height h2, .width h2, .msoffice h2 {
+    padding-top: 50px;
+    color: white;
+}
+
+.height p, .width p, .msoffice p {
+    color: rgb(139, 138, 138);
+    padding-top: 10px;
+}
+
+.height:hover, .width:hover, .msoffice:hover {
+    background-color: #002b3d;
+    margin-top: 15px;
+    box-shadow: 0 0 20px #20d9d0;
+    cursor: pointer;
+}
+  .skills {
+    text-align: center;
+    padding: 60px 20px;
+    height: 600px;
+    font-size: 35px;
+    padding-top: 430px;
+  }
+      .skills h2 span {
+    color: #20d9d0;
+}
+        .skeleton {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+    
+ .skill-box {
+    transition: 1s;
+    min-height: 300px;
+    height: auto;
+    flex: 1 1 230px;
+    max-width: 320px;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #022d66;
+    background-color: #011530;
+    border-radius: 10px;
+}
+
+.skill-box h3 {
+    padding-top: 50px;
+    color: white;
+    font-size: 25px;
+}
+
+ .skill-box p {
+    color: rgb(139, 138, 138);
+    padding-top: 10px;
+    font-size: 18px;
+}
+
+.height:hover, .width:hover, .skill-box:hover {
+    background-color: #002b3d;
+    margin-top: 15px;
+    box-shadow: 0 0 20px #20d9d0;
+    cursor: pointer;
+}
+   .touch {
+    text-align: center;
+    padding: 100px 20px 60px;
+    height: auto;
+    font-size: 35px;
+}  
+   .touch h2 span{
+       color: #20d9d0;
+       
+   }
+   .touch .skeleton{
+    margin-top: 60px;
+   }
+   .contact{
+    padding: 100px 8%;
+    text-align: center;
+    margin-top: 120px;
+   }
+   .contact h2{
+    font-size: 50px;
+    margin-bottom: 50px;
+    color: white;
+   }
+   .contact h2 span{
+    color: #20d9d0;
+   }
+  
+    .getincontact{
+        transition: 1s;
+    min-height: 300px;
+    height: 550px;
+    flex: 1 1 230px;
+    max-width: 420px;
+    padding: 20px;
+    margin-left: 60px;
+    border: 2px solid #022d66;
+    background-color: #011530;
+    border-radius: 10px;
+    
+    }
+     label{
+        font-family: cursive;
+       display: block;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px; 
+    }
+    input{
+        width: 340px;
+        height: 54px;
+        padding: 0 16px;
+        background-color: #002b3d;
+        color: white;
+        border: 1px solid #22c9d9;
+        border-radius: 10px;
+        font-size: 15px;
+        box-shadow:  0 0 5px rgba(red, green, blue, alpha);
+        transition: 1s;
+        margin-bottom: 15px;
+    }
+      .email{
+        font-family: cursive;
+       display: block;
+       color: white;
+        font-size: 18px;
+       font-weight: 600;
+        margin-bottom: 35px; 
+        
+        }
+        .odd{
+             width: 340px;
+        height: 54px;
+        padding: 0 16px;
+        background-color: #002b3d;
+        color: white;
+        border: 1px solid #22c9d9;
+        border-radius: 10px;
+        font-size: 15px;
+        box-shadow:  0 0 5px rgba(red, green, blue, alpha);
+        transition: 1s;
+        }
+        .old{
+            width: 340px;
+            height: 130px;
+            padding: 0 16px;
+        background-color: #002b3d;
+        color: white;
+        border: 1px solid #22c9d9;
+        border-radius: 10px;
+        font-size: 15px;
+        text-align: start;
+        box-shadow:  0 0 5px rgba(red, green, blue, alpha);
+        transition: 1s;
+        
+        }
+        .send{
+            color: #20d9d0;
+            color: black;
+            font-weight: 600;
+            width: 350px;
+        }
+        .send :hover{
+              background-color: #002b3d;
+             margin-top: 15px;
+             box-shadow: 0 0 20px #20d9d0;
+             cursor: pointer;
+        }
+        .getinmessage{
+            transition: 1s;
+    min-height: 300px;
+    height: 550px;
+    flex: 1 1 230px;
+    max-width: 420px;
+    padding: 20px;
+    margin-left: 550px;
+    padding-left: 60px;
+    border: 2px solid #022d66;
+    background-color: #011530;
+    border-radius: 10px;
+        }
+        .reach{
+            font-family: cursive;
+            padding-top: 100px;
+        }
+        .lap{
+            color: #22c9d9;
+            padding-top: 35px;
+        }
+        .git{
+            font-family:cursive;
+            padding-top: 25px;
+        }
+        .link{
+             font-family:cursive;
+            padding-top: 25px;
+        }
+        .face{
+             font-family:cursive;
+            padding-top: 25px;
+        }
+        .huawei {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    width: 100%;
+}
+
+.getincontact, .getinmessage {
+    flex: 1;
+    max-width: 420px;
+    min-width: 0;
+    height: 550px;
+    margin: 0;
+}
+      </style>
+ </head>
+<body>
+
+    <nav>
+        <h2>My Portfolio.</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="home" id="home">
+
+        <div class="content">
+
+            <h3>Hello, It's Me</h3>
+
+            <h1>Muqadas Rajput</h1>
+
+            <h2>And I'm a Web Designer</h2>
+
+            <p>
+                I'm a passionate web developer who loves
+                creating beautiful websites and learning
+                new technologies.
+            </p>
+      
+            <button>More About Me</button>
+
+        </div>
+
+        <div class="photo">
+            <img src="whatsapp.28 PM.png" alt="My Picture">
+        </div>
+
+    </section>
+    <section class="about" id="about">
+      <h2>About <span>Me</span></h2>
+      <p>Hi! I'm a first year Computer Science Student interested in Web Development and Cyber Security & Graphic Designing. I enjoy learning new technologies and creating websites.</p>
+      <p>I enjoy creating designs, exploring new technologies and improving my computer skills.</p> 
+      <p>My goal is to become a Software Engineer and build creative and useful digital projects. I believe in learning, growing and improving my skills everyday.</p>
+    </section>
+    <section class="myservice">
+    <h2>My <span>Services</span></h2>
+</section>
+  
+<div class="container">
+
+    <div class="height">
+        <h2>Web Designing</h2>
+        <p>
+            From creative website designs to responsive layouts,
+            I enjoy creating attractive and user-friendly websites.
+            I turn ideas into beautiful digital experiences using
+            HTML and CSS.
+        </p>
+    </div>
+
+    <div class="width">
+        <h2>Graphic Designing</h2>
+        <p>
+            From social media posts to creative presentations,
+            I enjoy designing attractive graphics using Canva.
+            I focus on creativity, colors and making every design
+            look unique and professional.
+        </p>
+    </div>
+
+    <div class="msoffice">
+        <h2>MS Office</h2>
+        <p>
+            I have experience working with Microsoft Word, Excel
+            and PowerPoint. I enjoy creating documents, organizing
+            information and preparing presentations for academic
+            and professional purposes.
+        </p>
+    </div>
+</div>
+      <section class="skills" id="skills">
+               <h2>My <span>Skills</span></h2>
+      </section>
+      <div class="skeleton">
+
+    <div class="skill-box">
+        <h3>Html, CSS</h3>
+       <p>Basic.</p> <p>Html document Structure.</p> <p>Headings, Paragraphs, list and links.</p> <p>Images and Multimedia.</p>
+    </div>
+
+    <div class="skill-box">
+        <h3>Graphic Designing</h3>
+        <p>
+            Canva & Basic Photoshop.
+        </p> <p>Banner.</p> <p>Panaflex.</p> <p>Wedding Cards. </p> <p>Advertisements.</p>
+    </div>
+
+    <div class="skill-box">
+        <h3>MS Office</h3>
+        <p>
+            Ms Word, Ms Excel, Ms PowerPoint.
+        </p> <p>Data Entry and Data Management.</p> <p>File and Folder Management.</p>
+    </div>
+    <div class="skill-box">
+        <h3>Cyber Security</h3>
+        <p>Fundamentals.</p> <p>Information Security.</p> <p>Password Security and Management.</p> <p>Data Privacy and Management.</p>
+    </div>
+</div>
+   <div class="touch" id="projects">
+    <h2>My <span>Projects</span></h2>
+     <div class="skeleton">
+    <div class="skill-box">
+        <h3>Html, CSS</h3>
+       <p>Basic.</p> <p>Html document Structure.</p> <p>Headings, Paragraphs, list and links.</p> <p>Images and Multimedia.</p>
+    </div>
+
+    <div class="skill-box">
+        <h3>Graphic Designing</h3>
+        <p>
+            Canva & Basic Photoshop.
+        </p> <p>Banner.</p> <p>Panaflex.</p> <p>Wedding Cards. </p> <p>Advertisements.</p>
+    </div>
+
+    <div class="skill-box">
+        <h3>MS Office</h3>
+        <p>
+            Ms Word, Ms Excel, Ms PowerPoint.
+        </p> <p>Data Entry and Data Management.</p> <p>File and Folder Management.</p>
+    </div>
+    <div class="skill-box">
+        <h3>Cyber Security</h3>
+        <p>Fundamentals.</p> <p>Information Security.</p> <p>Password Security and Management.</p> <p>Data Privacy and Management.</p>
+    </div>
+</div> 
+    
+    </div>
+       <section class="contact" id="contact">
+        <h2>Get In <span>Touch</span></h2>
+       </section>
+      <div class="huawei">
+       <div class="getincontact">
+        <label>Name</label>
+        <input type="text" placeholder="Your Name"> <br>
+        <label class="email">Email</label>
+        <input class="odd" placeholder="your.email@example.com">
+        <label class="message">Message</label>
+        <input class="old" placeholder="How can I help you!">
+        <button class="send">Send Message</button>
+</div>
+       <div class="getinmessage">
+        <h3 class="reach"> or reach me directly at:</h3>
+        <h3 class="lap">muqadasrajput94@gmail.com</h3>
+        <h3 class="git">GitHub</h3>
+        <h3 class="link">Linkedin</h3>
+        <h3 class="face">Facebook</h3>
+       </div>
+       </div>
+
+</body>
+</html>
